@@ -1,124 +1,107 @@
-# JFAUTODETAILING Editing Guide
+# JF Auto Detailing — Editing Guide
 
-## Good news: everything is editable
-This website is built as plain HTML, CSS and JavaScript. That means you can edit literally everything later:
-- text
-- colours
-- pages
-- images
-- pricing
-- forms
-- booking steps
-- buttons
-- layout
-- service lists
-- contact details
+## Project basics
 
-There is no locked builder and no hidden proprietary system.
+The website is a static multi-page site built with plain HTML, CSS and vanilla JavaScript. There is no framework, package manager, build step, database or locked website builder.
 
-## Fastest place to edit shared details
-Edit `assets/js/site-config.js` to change the phone number, email, WhatsApp link, opening hours, social links, location and footer description across every page.
+The ten pages are:
+
+- `index.html` — homepage
+- `services.html` — service descriptions and working times
+- `pricing.html` — guide prices, package selector, extras and offers
+- `booking.html` — SMS booking enquiry form
+- `gallery.html` — before-and-after gallery
+- `reviews.html` — reviews page
+- `about.html` — business story
+- `areas.html` — location and service area
+- `contact.html` — contact details and SMS enquiry
+- `faq.html` — frequently asked questions
 
 ## Where to edit things
-- `index.html` = homepage
-- `services.html` = service descriptions
-- `pricing.html` = price table
-- `booking.html` = booking form layout and steps
-- `gallery.html` = gallery page
-- `reviews.html` = reviews and trust badges
-- `about.html` = business story
-- `areas.html` = areas covered
-- `contact.html` = contact details and contact form
-- `faq.html` = FAQs
-- `assets/css/style.css` = colours, spacing, visual design, buttons, cards, logo sizing
-- `assets/js/script.js` = menu, animations, FAQ behaviour, before/after slider, booking step logic
 
-## Logo and colours
-The cleaned logo file is saved at:
-- `assets/images/jf-logo.png`
+- `assets/css/style.css` — colours, typography, spacing, responsive layouts, buttons, cards, forms, package selector and logo sizing
+- `assets/js/script.js` — mobile navigation, reveal effects, before/after sliders, FAQ accordions, booking form behaviour, conditional package fields and SMS generation
+- `assets/js/site-config.js` — phone number, SMS URL, social profile URLs, location and shared footer description
+- `assets/images/` — website logo, favicons and real customer photos
+- `PROJECT-HANDOFF.md` — current detailed project handoff and business rules
+- `PROJECT-STATE.json` — current structured project facts and pending client values
 
-Current brand colours were adjusted to better match the logo:
-- Orange deep: `#cf7227`
-- Brand orange: `#f28c1f`
-- Amber highlight: `#ffb321`
-- Silver: `#d7d9dc`
-- Charcoal: `#14181d`
-- Dark background: `#0d1014`
+## Logo and favicons
 
-These live at the top of `assets/css/style.css` inside `:root`, so they are very easy to change later.
+The approved logo is the orange sports car with silver JF lettering:
 
-## How to change the booking system later
-The current booking page is a front-end demo. It now includes sensible `name` attributes, so it is easier to connect later.
+- `assets/images/jf-mark-transparent.webp` — logo used in the header and footer
+- `assets/images/jf-mark-transparent.png` — high-quality PNG copy of the approved logo
 
-### Future option 1 — simple and fast
-Connect the form to:
-- Formspree
-- Netlify Forms
-- Basin
-- a simple PHP mail handler
+The orange JF favicon set is:
 
-Best if you mainly want booking requests sent to email.
+- `favicon-jf.ico`
+- `favicon-jf.svg`
+- `favicon-jf-16.png`
+- `favicon-jf-32.png`
+- `favicon-jf-180.png`
+- `favicon-jf-512.png`
 
-### Future option 2 — proper custom booking system
-Create a real backend using something like:
-- Node.js + Express
-- PHP
-- Supabase / Firebase
-- a custom database
+Unused older logo and car-only favicon attempts were removed from the current working project during the 30 November 2026 maintenance update. Do not reintroduce them as live assets.
 
-Then the form can:
-- save bookings
-- send confirmation emails
-- show available dates
-- block unavailable times
-- store customer notes
-- create an admin dashboard
+## Brand colours and typography
 
-### Future option 3 — easiest no-code approach
-Embed or link to a booking platform like:
-- Calendly
-- TidyCal
-- SimplyBook.me
-- Setmore
+The current palette is defined in `:root` at the top of `assets/css/style.css`:
 
-This is the fastest live solution if you want something working soon.
+- Main orange: `#f58220`
+- Bright orange: `#ff9d2e`
+- Deep orange: `#c75a0b`
+- Near black: `#050709`
+- Dark panel: `#11161b`
+- Raised panel: `#161c22`
+- Silver: `#d8dde2`
+- Main text: `#f4f6f8`
+- Body text: `#c7ced5`
 
-## How the current booking page works
-The page is split into 5 steps:
-1. Vehicle
-2. Service
-3. Date
-4. Address
-5. Customer details
+The site uses local/system font stacks for performance:
 
-The step behaviour is controlled in `assets/js/script.js`.
-If you want to add, remove or rename steps later, we can do that.
+```css
+--display: Bahnschrift, "Arial Narrow", "Segoe UI", Arial, sans-serif;
+--body-font: Aptos, "Segoe UI", Arial, sans-serif;
+```
 
-## Speed notes
-The site was adjusted to be a bit lighter by:
-- removing the external Google font request
-- using the local/system font stack instead
-- reducing some visual overhead in the header
-- keeping the site as plain HTML/CSS/JS with no framework bloat
+Use orange for emphasis, borders and calls to action rather than flooding whole sections with it.
 
-When real images are added, the biggest speed improvements will come from:
-- resizing images properly
-- converting them to WebP or AVIF
-- lazy-loading non-critical images
-- keeping video compressed
+## Current services, prices and timings
 
-## Important factual correction saved
-The website template originally used the source note saying “16 years in business”. This has now been corrected in the files.
-Use:
-- `Since 2023`
-- or a custom founder story
+Use `PROJECT-HANDOFF.md` and `PROJECT-STATE.json` as the source of truth. Current confirmed working times include:
 
-You can also mention that the owner is 16 on the About page if you want that to be part of the brand story.
+- Exterior Valet and Interior Valet: 1–1.5 hours
+- Full Valet and Interior Detail: 2–3 hours
+- Engine Bay Detail and Clay Bar Decontamination: 20–30 minutes
+- Seat and floor-mat extraction: depends on condition and quantity
 
-## Visual refresh completed
-- The exact logo filename is `assets/images/jf-logo.png`.
-- The logo was cropped and compressed so it loads faster and appears larger in the header.
-- A favicon and Apple touch icon were created from the JF mark.
-- The site palette now matches the orange, amber, silver, charcoal and black logo colours.
-- The header, buttons, cards, forms, placeholders and footer were refined.
-- Shared business information now comes from `assets/js/site-config.js`.
+Paint correction has 1-step and 2-step options, each for small, medium and large vehicles. Ceramic coating has 2-year, 3-year and 4-year options, each for small, medium and large vehicles.
+
+Final price ranges, specialist-service times and vehicle-size definitions are still awaited. Do not invent these. Existing guide prices must not be presented as confirmed prices for every new size/package combination.
+
+## Booking form behaviour
+
+The booking page does not create an instant booking. It prepares a text message to JF.
+
+- The customer selects a service.
+- Paint correction reveals 1-step / 2-step and vehicle-size selectors.
+- Ceramic coating reveals 2-year / 3-year / 4-year and vehicle-size selectors.
+- The package selector on `pricing.html` can prefill these options on `booking.html`.
+- The chosen package details are included in the prepared SMS.
+- Paint correction / machine polishing and ceramic coating display the existing 50% deposit notice.
+
+The site uses normal phone calls and SMS/text messages. Do not add WhatsApp. Bookings are agreed directly with JF; the site does not confirm availability or book a calendar slot.
+
+## Editing and testing
+
+1. Edit the relevant HTML page for content.
+2. Edit `assets/css/style.css` for visual changes.
+3. Edit `assets/js/script.js` for interactions.
+4. Keep labels, keyboard focus states and mobile layouts accessible.
+5. Check all ten pages after shared CSS or JavaScript changes.
+6. Increment the `?v=` cache-busting value in the HTML references when changing shared CSS or JavaScript.
+7. Test the package selector and verify that its selections appear in the booking SMS.
+8. Compare every published price and business claim with the latest client-approved information.
+
+Deliver changes as a delta ZIP unless a complete project archive is requested.

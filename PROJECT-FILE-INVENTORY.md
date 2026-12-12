@@ -1,31 +1,43 @@
 # Project File Inventory
 
-Total files: 27
+Total files: 37 (excluding this inventory file)
 
-- `EDITING-GUIDE.md` — 3952 bytes — `780ecf828ee3c54bae8e9e8ffa5e5853c9a09d1ace380a2b4dc2e387f3983f33`
-- `LOGO-AND-COLOUR-NOTES.md` — 895 bytes — `bb6e35f900a7701c66bd3a863b50edfb94fae94d529d896d0912cadcc2332fb3`
-- `PROJECT-FILE-INVENTORY.md` — 3026 bytes — `969d0c0b7011079918519b4a70eeac211ba349af4caf673ce3d3f3acfb64707e`
-- `PROJECT-MASTER-CHECKLIST.md` — 37823 bytes — `a95c41a260366d6279e82d57be55d070deaa1f904d2892ce1ba57bd9f527ed89`
-- `PROJECT-STATE.json` — 6904 bytes — `0cfbbd6a5a5b260d9d8217f8baf237e9ce94892db4270d89d272bbff0df3fdd3`
-- `README.txt` — 1861 bytes — `4205b91d04a1a40890b4d2ce425a6d8bf5a78220d4fd0829bd5d1b59630f9984`
-- `about.html` — 6630 bytes — `766c30aebb12ea5a9b3c8d4b00e2b35057133f9d5c34811c290a8a91dabeb47e`
-- `areas.html` — 6003 bytes — `72c89eb043094f9994e0b00c0643363fe3b11a0ed48b40683b5b013d6a4d89db`
-- `assets/css/style.css` — 19650 bytes — `9cbefe2bc63e80d0b17181adc9f67cbc8dc323586d0b7477bad9611e6d76e548`
-- `assets/images/ADD-IMAGES-HERE.txt` — 40 bytes — `6e8e1956c92e1f253c636d6f1fe8cd812cbf800335a0b025a7f405a7757c1d2a`
-- `assets/images/apple-touch-icon.png` — 24360 bytes — `6e50c42c29a44f61e8d5e0cec3ebb19e5da0f8ba7586516de63da17a51d4791d`
-- `assets/images/favicon-16.png` — 676 bytes — `05fc9ba03f1a776f21e2244964b1f549ffd2ea2d4c9758945ea9cc11bcf6916c`
-- `assets/images/favicon-32.png` — 1761 bytes — `c9b303b36a5289c95519d7f4617b053c22241fa5a6cd1309bc41919d91548029`
-- `assets/images/favicon-512.png` — 166076 bytes — `a0bcf6f4e8a41c67d331fccd18af9eb3c67cfcd66f761f2a55529c3fecadb4ad`
-- `assets/images/favicon.ico` — 5742 bytes — `ea13a9f7fbb1dc9f14444ddcce51ee41bc94bc95a0b100a2cdc05e8f892f3f73`
-- `assets/images/jf-logo.png` — 59489 bytes — `79adf120ca31ada9293fb91967566edefdb6e46b95c9c5e6777a698e81608b92`
-- `assets/images/jf-logo.webp` — 130774 bytes — `67f15e2d6d68356190065dc29b0b6a46bf35a6d92903febdc1c4061589d60cf9`
-- `assets/js/script.js` — 5892 bytes — `22c0f1d917e2f0df8a20e0db6c0a656fed19b57e31427ea46e145356051e80d4`
-- `assets/js/site-config.js` — 935 bytes — `cb3c6637cdbebcc302a5822c8550295ae2cdb89cc837554ace9be7768458584d`
-- `booking.html` — 9353 bytes — `ba3e1f0b4a0b445c027fe232d321931c3baee1f339ba99ff451dba203deea1e7`
-- `contact.html` — 7066 bytes — `491f1d73ff76615ce44d2fafccb85364275f4ffef09d8e363d8f66dd8db34531`
-- `faq.html` — 7310 bytes — `f4bcc9818cd043f3b709edb6a9f40d2bf068a73dc40d4bb11884b49b38a0e646`
-- `gallery.html` — 6396 bytes — `96fc061577ddbcb19a7caa144a77258ed0011eca8427ac9d6e37179af68f3bed`
-- `index.html` — 10451 bytes — `37c1d7b8b0d605f7604888802bd9f7deb34e528b99de85f6cb5adf54affffe1e`
-- `pricing.html` — 6598 bytes — `98e3280c2849a9a293f703046c504ba8c350b4363ad23e4894f38fccc077e869`
-- `reviews.html` — 7954 bytes — `154521451026abd5b2eb3eb3218f940a726055053ce308c8fb790f6acf9ab65f`
-- `services.html` — 8515 bytes — `927444aff1c1162356813692e28837a574e4c16540efa9fad962fd8e4085ef8a`
+File sizes and SHA-256 hashes are generated from the current working project snapshot dated 30 November 2026.
+
+- `EDITING-GUIDE.md` — 4,829 bytes — `348dd50a69d08d3b94a36559b9fb88228b9b46bf28a942b647006d3e4eba734a`
+- `LOGO-AND-COLOUR-NOTES.md` — 1,862 bytes — `9bc89b0ba03b1b8ea9221912694cc8e3cc7886fa5c95195f82cbf027a7130591`
+- `PROJECT-HANDOFF.md` — 25,433 bytes — `fbb78b5f888b64b1a1086bb233449f13538131ef877309a95158220d554615e6`
+- `PROJECT-MASTER-CHECKLIST.md` — 6,019 bytes — `9c36524b68700da27b358321f0bfd27096671aba90e8338327e3e3fccc6980d2`
+- `PROJECT-STATE.json` — 5,774 bytes — `8fab4387b744d1c26675821d625d2ff213242c0be9154413d7a93dac556eb9db`
+- `REMOVE-UNUSED-ASSETS.txt` — 893 bytes — `22df271a0f53864415ed2b8ec11d95cf29bb2244468349e597b79d7a5a9d4973`
+- `UPDATE-NOTES-2026-11-30.md` — 2,557 bytes — `441f408134f311d225b7d24d83aa151dcf3088076171b8f4214385962ac3e0ed`
+- `about.html` — 8,072 bytes — `34c9060027a4f214fe0b2d98293003ff2aac2cabe18710b4ba6a6e86b1425cac`
+- `areas.html` — 7,522 bytes — `d57164b4ff2711c16029f0c6a2397ced45396603bef0153dc053262561d7f933`
+- `assets/css/style.css` — 26,302 bytes — `3b3ed2a2842c5c47b486574c4055529c00c90bce50e96c198b84829aba63e39d`
+- `assets/images/ceramic-after.webp` — 151,134 bytes — `88e14801a462363304c8271d303e60cebc38a0fb8c6c0b8ae9ba9ce5044d5306`
+- `assets/images/ceramic-before.webp` — 202,398 bytes — `223b863e1aa8a2ff2bccb9e51b17a04d7b8f104245dbc7cf223fb9b5f9d0b094`
+- `assets/images/favicon-jf-16.png` — 615 bytes — `b6dd22d049b3ecb7ffb6e79124d2efd804aee43bcc648b89b049e02f92b275d3`
+- `assets/images/favicon-jf-180.png` — 10,317 bytes — `c30fb1df21a7fc95e8b837de95c498011a45b631644d075c0fcb5b0041289ecf`
+- `assets/images/favicon-jf-32.png` — 1,412 bytes — `68b59439008347fd2beb150f7efd8543c447a88288b4b8902b6c8d50e2438887`
+- `assets/images/favicon-jf-512.png` — 14,017 bytes — `166526c16fc0a28027831a0186bc3038d9f4311b6bfa2dfab2c176861c72d001`
+- `assets/images/favicon-jf.ico` — 7,590 bytes — `ce6d344b44c9e16219b96ec75d34cc9f0700f5fbd94172cdfb9a0f0d2759afa9`
+- `assets/images/favicon-jf.svg` — 293 bytes — `df8eba1096f8c600e9fd7ef9b39e1e434344c916323a5b125935151d040b958f`
+- `assets/images/hero-finish.webp` — 203,248 bytes — `d274dda364ca1e42630b7433eb03808a7beb7fc8b1f894201a2d353f16bfeaed`
+- `assets/images/interior-after.webp` — 113,826 bytes — `9c0ccbb41788ddc5320fe6270aebc4137cc67ff98db7a2404f3d7891d0cce47b`
+- `assets/images/interior-before.webp` — 109,970 bytes — `b0dcf69c33c371495a2c0207dfb2bddb227264a274f439cf3ea8b3deb999ba51`
+- `assets/images/jf-mark-transparent.png` — 716,626 bytes — `7a778f47aefc87db430cd45a2632fad23de6f39e78210c155041aefea2b8adcb`
+- `assets/images/jf-mark-transparent.webp` — 266,210 bytes — `db07c25614da507f6c765dadc173bf8d33f5c27c5755772366de9deccd92ec4b`
+- `assets/images/suv-after.webp` — 116,176 bytes — `23313c76c68f6dd85a770394ddb349e60d6400ee878ebf7478e5a2b469846bff`
+- `assets/images/suv-before.webp` — 112,618 bytes — `5272ed942b16b31a50895b865faa92cfe7bd38cf22751a0088facc11c5950fda`
+- `assets/images/van-after.webp` — 62,616 bytes — `88e7193c096e5eb71bf237967cf62039c94472fc8e5bf8eadb794dfe5bb2ca04`
+- `assets/images/van-before.webp` — 78,900 bytes — `becac279e5049be5c3f7bca5abdcf919ea7d6d6e2dc10fd23e638e76e3979014`
+- `assets/js/script.js` — 10,723 bytes — `1044e88403500faa28122712ffa0aa947a0bb2ab081ee2173811c6306325a6dc`
+- `assets/js/site-config.js` — 701 bytes — `4f081216afc6a44efceb9709f2407d7d4035924212b5396a1ed317ef6654adc7`
+- `booking.html` — 10,630 bytes — `cdb57784b7c0c86c9a06a6c54c28fd049f0756af78014abe4833b3802e233a47`
+- `contact.html` — 8,992 bytes — `9e3e2f68c444d7693a955ed2d7e9cc8806a6a8713006e23366d44b3a6404351f`
+- `faq.html` — 8,626 bytes — `de09ebace10998a8b864cf2f8d81fbd91454aa08107d3f73da6f7d934df77870`
+- `gallery.html` — 9,918 bytes — `e75fa21c9eef7d73eaad8eecca8029e2de6471afc28dd9955b49f7409d7b373c`
+- `index.html` — 13,306 bytes — `6ae264ab395d487e0c1afe0e0b1cfd11f32f833b64c062a177d8db0902511033`
+- `pricing.html` — 13,412 bytes — `ee5bc57fe00d168d57defe2ca8cdb424c87c9471dd7473896902f460519b541d`
+- `reviews.html` — 7,138 bytes — `81ae93e8be0c445f3436e71955858eb31647a130af84da6ab6e88e3687e0f73a`
+- `services.html` — 12,209 bytes — `fe24e7404e6c2c9d58594550224c356a9b4466cd5e74dbf6b65c123b6ccf08cd`

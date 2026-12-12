@@ -1,0 +1,5 @@
+JF Auto Detailing — asset note for this update
+
+Do not delete any existing image, logo or favicon files when applying this update.
+This update changes the HTML, shared stylesheet and JavaScript only; the existing
+image assets are retained and remain in use by the website.

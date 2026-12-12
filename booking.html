@@ -3,73 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="description" content="Request a JF Auto Detailing booking in Marks Tey by preparing a message with your vehicle and preferred service.">
+<meta name="description" content="Request a JF Auto Detailing booking in Marks Tey by preparing a text message with your vehicle and preferred service.">
 <meta name="theme-color" content="#050709">
 <title>Book Now | JF Auto Detailing</title>
-<link rel="canonical" href="https://jfautodetailing.co.uk/booking.html">
 <link rel="icon" href="assets/images/favicon-jf.ico?v=11" sizes="any">
 <link rel="icon" href="assets/images/favicon-jf-32.png?v=11" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/images/favicon-jf-180.png?v=11" sizes="180x180">
 
 <script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="assets/css/style.css?v=17">
-<script defer src="assets/js/site-config.js?v=12"></script>
-<script defer src="assets/js/script.js?v=13"></script>
+<link rel="stylesheet" href="assets/css/booking.css?v=3">
+<script defer src="assets/js/site-config.js?v=11"></script>
+<script defer src="assets/js/script.js?v=12"></script>
+<script defer src="assets/js/booking.js?v=1"></script>
+<script defer src="assets/js/booking-message.js?v=1"></script>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="logo" href="index.html" aria-label="JF Auto Detailing homepage">
-      <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="974" height="249" alt="JF Auto Detailing">
+      <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="602" height="146" alt="JF Auto Detailing">
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><span></span></button>
     <nav aria-label="Main navigation">
-      <ul class="nav-links" id="main-navigation"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="areas.html">Location</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li class="nav-socials"><a class="social-icon" data-social="instagram" href="#" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="4.75"></rect><circle cx="12" cy="12" r="4.1"></circle><circle cx="17.55" cy="6.45" r="1.05"></circle></svg><span class="sr-only">Instagram</span></a><a class="social-icon" data-social="tiktok" href="#" aria-label="TikTok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.7 3.2c.34 1.9 1.37 3.09 3.27 3.77.63.22 1.28.33 1.93.34v2.48a8.17 8.17 0 0 1-4.1-1.08v5.62a5.8 5.8 0 1 1-5.8-5.79c.33 0 .65.03.96.08v2.53a3.28 3.28 0 0 0-.96-.14 3.31 3.31 0 1 0 3.31 3.32V3.2h1.39Z"></path></svg><span class="sr-only">TikTok</span></a><a class="social-icon" data-social="facebook" href="#" aria-label="Facebook"><svg aria-hidden="true" viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06H297V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg><span class="sr-only">Facebook</span></a></li><li class="nav-cta"><a class="btn btn-primary" href="booking.html">Book Now</a></li></ul>
+      <ul class="nav-links" id="main-navigation"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li class="nav-socials"><a class="social-icon" data-social="instagram" href="#" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="4.75"></rect><circle cx="12" cy="12" r="4.1"></circle><circle cx="17.55" cy="6.45" r="1.05"></circle></svg><span class="sr-only">Instagram</span></a><a class="social-icon" data-social="tiktok" href="#" aria-label="TikTok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.7 3.2c.34 1.9 1.37 3.09 3.27 3.77.63.22 1.28.33 1.93.34v2.48a8.17 8.17 0 0 1-4.1-1.08v5.62a5.8 5.8 0 1 1-5.8-5.79c.33 0 .65.03.96.08v2.53a3.28 3.28 0 0 0-.96-.14 3.31 3.31 0 1 0 3.31 3.32V3.2h1.39Z"></path></svg><span class="sr-only">TikTok</span></a><a class="social-icon" data-social="facebook" href="#" aria-label="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13.63 21v-7.02h2.36l.35-2.74h-2.71V9.49c0-.79.22-1.33 1.35-1.33H16.1V5.72c-.2-.03-.92-.09-1.76-.09-1.74 0-2.94 1.06-2.94 3v2.61H9v2.74h2.4V21h2.23Z"></path></svg><span class="sr-only">Facebook</span></a></li><li class="nav-cta"><a class="btn btn-primary" href="booking.html">Book Now</a></li></ul>
     </nav>
   </div>
 </header><main id="main-content">
-<section class="page-hero"><div class="container"><span class="eyebrow">Book Now</span><h1>Arrange a time that works for you.</h1><p>Complete the details below and the website will prepare a message for JF. Send it to start arranging your booking.</p></div></section>
-<section class="section"><div class="container form-shell">
-  <form class="form-card reveal" data-booking-form>
+<section class="page-hero"><div class="container"><span class="eyebrow">Book Now</span><h1>Choose your service. See your estimate.</h1><p>Tell us about your vehicle and what you need. The estimate updates as you make your selections, then you can send the details straight to JF by text.</p></div></section>
+<section class="section"><div class="container form-shell booking-shell">
+  <form class="form-card booking-card" id="booking-form" data-smart-booking-form>
+    <div class="booking-section-heading"><span class="booking-section-number">01</span><div><h2>Your details</h2><p>So JF knows who to reply to.</p></div></div>
     <div class="form-grid">
       <div class="form-group"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Enter your name"></div>
       <div class="form-group"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Enter your phone number"></div>
       <div class="form-group full"><label for="vehicle">Vehicle make and model</label><input id="vehicle" name="vehicle" required placeholder="For example: Ford Fiesta"></div>
-      <div class="form-group full"><label for="service">Service</label><select id="service" name="service" required>
-        <option value="">Choose a service</option>
-        <option>Exterior Valet</option><option>Interior Valet</option><option>Full Valet</option><option>Deep Interior Clean</option><option>Seat Extraction</option><option>Floor Mat Extraction</option><option>Engine Bay Detail</option><option>Clay Bar Decontamination</option><option>Machine Polishing</option><option>Ceramic Coating (2 year)</option>
-      </select></div>
-      <fieldset class="form-group full"><legend>Optional extras</legend><div class="checkbox-grid">
-        <label class="check"><input type="checkbox" name="extras" value="Spray Sealant">Spray Sealant</label>
-        <label class="check"><input type="checkbox" name="extras" value="Headlight Restoration">Headlight Restoration</label>
-        <label class="check"><input type="checkbox" name="extras" value="Pet Hair Removal">Pet Hair Removal</label>
-        <label class="check"><input type="checkbox" name="extras" value="Excessive Mud / Sand Surcharge">Mud / Sand Surcharge</label>
-      </div></fieldset>
-      <div class="form-group"><label for="date">Preferred date</label><input id="date" name="date" type="date" required></div>
-      <div class="form-group"><label for="time">Preferred time</label><input id="time" name="time" type="text" required placeholder="Morning, afternoon or a time"></div>
-      <div class="form-group full"><label for="notes">Anything JF should know?</label><textarea id="notes" name="notes" placeholder="Tell JF about the condition of the vehicle or the result you want"></textarea></div>
-      <div class="form-group full"><label class="check legal-check"><input type="checkbox" name="terms" required><span>I understand this is a booking enquiry, not an automatic confirmation, and I agree to the <a href="terms.html">booking terms</a> and <a href="privacy.html">privacy notice</a>.</span></label></div>
     </div>
-    <div class="deposit-alert"><strong>50% deposit required.</strong> Machine polishing and ceramic coating require a 50% deposit.</div>
-    <p class="form-privacy">The website does not store your booking details. Your device opens the prepared message for you to review and send.</p><div class="form-actions"><p class="small" data-message-help>The button prepares a text message for you to send.</p><button class="btn btn-primary" type="submit" data-message-submit>Prepare Text Message</button></div>
+
+    <div class="booking-section-heading"><span class="booking-section-number">02</span><div><h2>Choose your service</h2><p>Choose a service to see its price and typical time.</p></div></div>
+    <div class="form-grid">
+      <div class="form-group full"><label for="booking-service">Main service</label><select id="booking-service" name="service" required>
+        <option value="">Choose a service</option>
+        <option value="exterior-valet">Exterior Valet — £25</option>
+        <option value="interior-valet">Interior Valet — £25</option>
+        <option value="full-valet">Full Valet — £40</option>
+        <option value="interior-detail">Interior Detail (Deep Interior Clean) — from £70</option>
+        <option value="seat-extraction">Seat Extraction — £15 per seat</option>
+        <option value="floor-mat-extraction">Floor Mat Extraction — £10 each</option>
+        <option value="engine-bay">Engine Bay Detail — £20</option>
+        <option value="clay-bar">Clay Bar Decontamination — from £30</option>
+        <option value="paint-correction">1-Step / Multi-Stage Paint Correction — £130–£290</option>
+        <option value="ceramic-coating">Ceramic Coating — £110–£220</option>
+      </select></div>
+
+      <div class="form-group booking-conditional" data-service-option="seat-extraction" hidden><label for="seat-quantity">Number of seats</label><input id="seat-quantity" name="seatQuantity" type="number" min="1" step="1" value="1" inputmode="numeric"><small class="field-hint">£15 per seat.</small></div>
+      <div class="form-group booking-conditional" data-service-option="floor-mat-extraction" hidden><label for="mat-quantity">Number of floor mats</label><input id="mat-quantity" name="matQuantity" type="number" min="1" step="1" value="1" inputmode="numeric"><small class="field-hint">£10 per floor mat.</small></div>
+
+      <div class="form-grid booking-nested-grid booking-conditional" data-service-option="paint-correction" hidden>
+        <div class="form-group"><label for="paint-step">Correction type</label><select id="paint-step" name="paintStep"><option value="">Choose correction type</option><option value="1-step">1-step paint correction</option><option value="2-step">Multi-stage paint correction</option></select></div>
+        <div class="form-group"><label for="vehicle-size">Vehicle size</label><select id="vehicle-size" name="vehicleSize"><option value="">Choose vehicle size</option><option value="Small">Small</option><option value="Medium">Medium</option><option value="Large">Large</option><option value="Not sure — please advise">Not sure — please advise</option></select></div>
+      </div>
+      <div class="form-grid booking-nested-grid booking-conditional" data-service-option="ceramic-coating" hidden>
+        <div class="form-group"><label for="coating-term">Coating protection</label><select id="coating-term" name="coatingTerm"><option value="">Choose protection length</option><option value="2-year">2-year coating</option><option value="3-year">3-year coating</option><option value="4-year">4-year coating</option></select></div>
+        <div class="form-group"><label for="vehicle-size-coating">Vehicle size</label><select id="vehicle-size-coating" name="vehicleSizeCoating"><option value="">Choose vehicle size</option><option value="Small">Small</option><option value="Medium">Medium</option><option value="Large">Large</option><option value="Not sure — please advise">Not sure — please advise</option></select></div>
+      </div>
+      <div class="form-group full booking-conditional booking-offer" data-service-option="full-valet" hidden><label class="check" for="first-time-full-valet"><input id="first-time-full-valet" name="firstTimeFullValet" type="checkbox" value="yes"><span>Apply the first-time Full Valet offer — £35 instead of £40</span></label><small>Only select this if this is your first booking with JF.</small></div>
+    </div>
+
+    <div class="booking-section-heading"><span class="booking-section-number">03</span><div><h2>Optional extras</h2><p>Add anything else you would like JF to take a look at.</p></div></div>
+    <fieldset class="form-group full booking-extras"><legend>Choose any extras</legend><div class="checkbox-grid">
+      <label class="check booking-extra"><input type="checkbox" name="extras" value="spray-sealant"><span>Spray Sealant</span><span>£10</span></label>
+      <label class="check booking-extra"><input type="checkbox" name="extras" value="headlight-restoration"><span>Headlight Restoration</span><span>From £40</span></label>
+      <label class="check booking-extra"><input type="checkbox" name="extras" value="pet-hair-removal"><span>Pet Hair Removal</span><span>From £15</span></label>
+      <label class="check booking-extra"><input type="checkbox" name="extras" value="mud-sand"><span>Excessive Mud / Sand</span><span>From £10</span></label>
+    </div></fieldset>
+
+    <div class="booking-section-heading"><span class="booking-section-number">04</span><div><h2>Preferred date and time</h2><p>JF will reply to agree a suitable time with you.</p></div></div>
+    <div class="form-grid">
+      <div class="form-group"><label for="booking-date">Preferred date</label><input id="booking-date" name="date" type="date" required></div>
+      <div class="form-group"><label for="time">Preferred time</label><input id="time" name="time" type="text" required placeholder="Morning, afternoon or a time"></div>
+      <div class="form-group full"><label for="notes">Anything JF should know?</label><textarea id="notes" name="notes" placeholder="Tell JF about the vehicle's condition or the result you want"></textarea></div>
+    </div>
+
+    <section class="booking-estimate" aria-live="polite" aria-atomic="true">
+      <div class="booking-estimate-header"><strong>Your live estimate</strong><span>Updates when you change your selections</span></div>
+      <div class="booking-estimate-grid">
+        <div class="booking-estimate-stat"><span>Estimated price</span><strong data-estimate-price>Choose a service</strong><p data-estimate-price-note>Select a service above to see an estimate based on the published prices.</p></div>
+        <div class="booking-estimate-stat"><span>Estimated time</span><strong data-estimate-time>—</strong><p data-estimate-time-note></p></div>
+      </div>
+      <ul class="booking-estimate-breakdown" data-estimate-breakdown></ul>
+      <p class="booking-estimate-footnote" data-estimate-footnote>Prices are guide estimates. JF will confirm the final quote before agreeing the booking.</p>
+    </section>
+    <div class="deposit-alert" data-deposit-alert hidden><strong>50% deposit required.</strong> Paint correction and ceramic coating require a 50% deposit.</div>
+    <div class="form-actions"><p class="booking-submit-note">Your message opens in WhatsApp on desktop or Messages on iPhone/iPad. Your booking is only confirmed once JF replies and agrees the date and time.</p><button class="btn btn-primary" type="submit">Send WhatsApp Message</button></div>
+    <div class="booking-message-fallback" id="booking-message-fallback">
+      <strong>If your <span data-message-app>WhatsApp</span> message does not open</strong>
+      <p>Copy the booking message below, open <span data-message-app>WhatsApp</span> or Messages yourself, and send it to <a href="tel:+447718823290">07718 823290</a>.</p>
+      <button class="btn btn-secondary" type="button" id="copy-booking-message">Copy booking message</button>
+      <textarea id="booking-message-preview" rows="7" readonly hidden aria-label="Booking message to copy"></textarea>
+    </div>
   </form>
-  <aside class="side-panel reveal"><span class="section-kicker">What happens next</span><h3>A personal reply from JF.</h3><ul>
-    <li>Your message opens with the booking details already filled in.</li>
-    <li>Send the message to JF using the contact option opened by your device.</li>
-    <li>JF replies and confirms a date and time. Hours vary, but bookings are usually possible on any day of the week, subject to personal availability.</li>
-    <li>Because JF cannot travel far, you drop the vehicle off in Marks Tey and collect it once the work is complete.</li>
-  </ul><div class="form-note">Access to a hose tap and an electrical plug for the extension cable is required. If the weather is unsuitable, the booking can be rearranged.</div></aside>
+
+  <aside class="side-panel booking-side-card">
+    <span class="section-kicker">What happens next</span><h3>A simple booking process.</h3>
+    <ol class="booking-steps">
+      <li><span>Choose your service and check the estimate.</span></li>
+      <li><span>Press the button to open WhatsApp on desktop or Messages on iPhone/iPad, with your details filled in.</span></li>
+      <li><span>Send your message to 07718 823290. If it does not open, use the copy-message instructions below the form.</span></li>
+      <li><span>JF will reply and agree a suitable date and time with you.</span></li>
+      <li><span>Drop the vehicle off in Marks Tey and collect it when complete.</span></li>
+    </ol>
+    <div class="form-note">Please make sure there is access to a hose tap and an electrical plug for the extension cable. If the weather is unsuitable, the booking can be rearranged.</div>
+    <a class="booking-pricing-link" href="pricing.html">View the full price list →</a>
+  </aside>
 </div></section>
 </main><div class="mobile-actions" aria-label="Quick contact actions">
   <a class="btn btn-secondary" data-phone-link href="tel:+447718823290">Call</a>
-  <a class="btn btn-primary" data-sms-link data-mobile-label="Text JF" data-desktop-label="Email JF" href="sms:+447718823290">Text JF</a>
+  <a class="btn btn-primary" data-sms-link href="sms:+447718823290">Text JF</a>
 </div>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo footer-logo" href="index.html" aria-label="JF Auto Detailing homepage">
-          <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="974" height="249" alt="JF Auto Detailing" loading="lazy">
+          <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="602" height="146" alt="JF Auto Detailing" loading="lazy">
         </a>
         <p data-config-text="footerDescription">Drop-off valeting and detailing in Marks Tey.</p>
       </div>
@@ -78,9 +135,7 @@
         <ul class="footer-links">
           <li><a href="services.html">Services</a></li>
           <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="gallery.html">Results</a></li>
-          <li><a href="reviews.html">Reviews</a></li>
-          <li><a href="areas.html">Location</a></li>
+          <li><a href="gallery.html">Results</a></li><li><a href="reviews.html">Reviews</a></li>
           <li><a href="booking.html">Book Now</a></li>
           <li><a href="about.html">About JF</a></li>
           <li><a href="faq.html">FAQs</a></li>
@@ -90,24 +145,19 @@
         <h4>Contact</h4>
         <div class="footer-contact">
           <a data-phone-link href="tel:+447718823290">07718 823290</a>
-          <a data-email-link href="mailto:jfautodetailingsupport@gmail.com">jfautodetailingsupport@gmail.com</a>
-          <a href="areas.html">Marks Tey, Essex</a>
-          <span data-config-text="hoursShort">Hours vary · usually available 7 days by arrangement</span>
+          <span>Marks Tey, Essex</span>
+          <span>Flexible times arranged directly</span>
           <span>Cash or bank transfer</span>
         </div>
-        <div class="social-row"><a class="social-icon" data-social="instagram" href="#" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="4.75"></rect><circle cx="12" cy="12" r="4.1"></circle><circle cx="17.55" cy="6.45" r="1.05"></circle></svg><span class="sr-only">Instagram</span></a><a class="social-icon" data-social="tiktok" href="#" aria-label="TikTok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.7 3.2c.34 1.9 1.37 3.09 3.27 3.77.63.22 1.28.33 1.93.34v2.48a8.17 8.17 0 0 1-4.1-1.08v5.62a5.8 5.8 0 1 1-5.8-5.79c.33 0 .65.03.96.08v2.53a3.28 3.28 0 0 0-.96-.14 3.31 3.31 0 1 0 3.31 3.32V3.2h1.39Z"></path></svg><span class="sr-only">TikTok</span></a><a class="social-icon" data-social="facebook" href="#" aria-label="Facebook"><svg aria-hidden="true" viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06H297V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg><span class="sr-only">Facebook</span></a></div>
+        <div class="social-row"><a class="social-icon" data-social="instagram" href="#" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="4.75"></rect><circle cx="12" cy="12" r="4.1"></circle><circle cx="17.55" cy="6.45" r="1.05"></circle></svg><span class="sr-only">Instagram</span></a><a class="social-icon" data-social="tiktok" href="#" aria-label="TikTok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.7 3.2c.34 1.9 1.37 3.09 3.27 3.77.63.22 1.28.33 1.93.34v2.48a8.17 8.17 0 0 1-4.1-1.08v5.62a5.8 5.8 0 1 1-5.8-5.79c.33 0 .65.03.96.08v2.53a3.28 3.28 0 0 0-.96-.14 3.31 3.31 0 1 0 3.31 3.32V3.2h1.39Z"></path></svg><span class="sr-only">TikTok</span></a><a class="social-icon" data-social="facebook" href="#" aria-label="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13.63 21v-7.02h2.36l.35-2.74h-2.71V9.49c0-.79.22-1.33 1.35-1.33H16.1V5.72c-.2-.03-.92-.09-1.76-.09-1.74 0-2.94 1.06-2.94 3v2.61H9v2.74h2.4V21h2.23Z"></path></svg><span class="sr-only">Facebook</span></a></div>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© <span data-year></span> JF Auto Detailing.</span>
-      <nav class="footer-legal" aria-label="Legal information">
-        <a href="privacy.html">Privacy</a>
-        <a href="cookies.html">Cookies</a>
-        <a href="terms.html">Booking terms</a>
-      </nav>
       <span>Established 2024 · Marks Tey</span>
     </div>
   </div>
 </footer>
+<script defer src="assets/js/booking-price-overrides.js?v=1"></script>
 </body>
 </html>

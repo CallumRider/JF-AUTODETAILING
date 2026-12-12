@@ -1,0 +1,26 @@
+JF AUTO DETAILING — FIXED WEBSITE UPDATE
+
+IMPORTANT: This ZIP starts at the website repository root. It does NOT contain an
+extra jf-autodetailing-work folder.
+
+INSTALL
+1. Download and extract this ZIP.
+2. Open the extracted folder. You should see index.html and the assets folder
+   immediately inside it.
+3. Copy everything inside the extracted folder into the ROOT of your existing
+   GitHub website repository — the same level where index.html already sits.
+4. Choose to replace/overwrite matching files when prompted.
+5. Keep all existing image files. Do not delete any assets for this update.
+6. Commit/push the changes, then hard-refresh the website (Ctrl + F5).
+
+KEY FILE LOCATIONS
+- assets/css/style.css
+- assets/js/site-config.js
+- assets/js/script.js
+
+The HTML pages have been updated to request style.css?v=13, site-config.js?v=11
+and script.js?v=12 to avoid using an older cached copy.
+
+This is a delta update, not a complete website backup. It contains the updated
+HTML/CSS/JavaScript and project notes. Your existing assets/images folder must
+remain in the repository.
