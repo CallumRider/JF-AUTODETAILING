@@ -1,9 +1,36 @@
-JF AUTO DETAILING — REVIEWS UPDATE
+JF AUTO DETAILING — LOCATION MAP & GALLERY RESTORATION
 
+This is a small update for the current test-version website. It restores the
+interactive Marks Tey location map and the three older customer gallery photos.
+It does not change the newer prices, package estimator, booking form or reviews.
+
+INSTALL
 1. Extract this ZIP.
-2. Upload the files and folders inside directly into the ROOT of your existing GitHub website repository.
-3. Replace matching files when GitHub asks.
-4. Keep all existing image files and JavaScript files; they are not included because this update does not change them.
-5. Commit the changes, then hard-refresh the website (Ctrl + F5).
+2. Copy the contents inside the extracted folder into the ROOT of your live
+   GitHub website repository (the same level as index.html).
+3. Replace matching files when prompted.
+4. IMPORTANT: keep your existing assets/images folder and its contents. The
+   restored gallery uses these original files:
+   - assets/images/recent-purple-finish.webp
+   - assets/images/recent-defender-front.webp
+   - assets/images/recent-defender-side.webp
+   These photos are still present in the current live repository; do not delete
+   them when applying the update.
+5. Commit/push the changes and allow GitHub Pages to redeploy.
+6. Hard-refresh the website with Ctrl + F5.
 
-The update adds the full customer reviews page, a homepage review preview, Reviews navigation/footer links, and responsive styling.
+WHAT THIS UPDATE RESTORES
+- A Location link in the navigation and footer on all ten pages.
+- The approximate Marks Tey / Colchester interactive map on areas.html.
+- A Load map button so Google Maps only loads when the visitor requests it.
+- Three older gallery photos: purple finish and two Defender views.
+
+FILES INCLUDED
+- 10 updated HTML pages
+- assets/css/style.css
+- assets/js/map-loader.js (new)
+- INSTALL-UPDATE.txt
+
+This is a delta update, not a complete website backup. Do not delete files that
+are not included in this ZIP. In particular, keep CNAME, robots.txt, sitemap.xml,
+privacy.html, cookies.html, terms.html and your existing image assets.
