@@ -15,6 +15,10 @@ qsa("[data-phone-link]").forEach((link) => {
   link.href = `tel:${config.phoneHref}`;
 });
 
+qsa("[data-sms-link]").forEach((link) => {
+  link.href = config.smsUrl;
+});
+
 qsa("[data-social]").forEach((link) => {
   const url = config.social?.[link.dataset.social];
   if (url) {
@@ -27,64 +31,6 @@ qsa("[data-social]").forEach((link) => {
 qsa("[data-year]").forEach((element) => {
   element.textContent = new Date().getFullYear();
 });
-
-const mobileDevicePattern = /Android|iPhone|iPad|iPod|IEMobile|Opera Mini|Mobile/i;
-const mobileUserAgent = Boolean(navigator.userAgentData?.mobile) || mobileDevicePattern.test(navigator.userAgent);
-const touchSizedDevice = navigator.maxTouchPoints > 0 && Math.min(window.screen.width, window.screen.height) <= 900;
-const iPadDesktopMode = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
-const usesSms = () => mobileUserAgent || touchSizedDevice || iPadDesktopMode;
-const emailAddress = typeof config.email === "string" ? config.email.trim() : "";
-
-qsa("[data-email-link]").forEach((link) => {
-  if (!emailAddress) return;
-  link.href = `mailto:${emailAddress}`;
-  if (!link.textContent.trim()) link.textContent = emailAddress;
-});
-
-const genericMessage = "Hi JF Auto Detailing, I'd like to ask about a service.";
-
-const buildSmsUrl = (message = "") => {
-  const smsUrl = config.smsUrl || `sms:${config.phoneHref || ""}`;
-  if (!message) return smsUrl;
-  const separator = smsUrl.includes("?") ? "&" : "?";
-  return `${smsUrl}${separator}body=${encodeURIComponent(message)}`;
-};
-
-const buildEmailUrl = (message = genericMessage, subject = "JF Auto Detailing enquiry") => {
-  const recipient = emailAddress;
-  return `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
-};
-
-const updateContactMethod = () => {
-  const smsMode = usesSms();
-
-  qsa("[data-sms-link]").forEach((link) => {
-    if (!link.dataset.mobileLabel) link.dataset.mobileLabel = link.textContent.trim() || "Text JF";
-    if (!link.dataset.desktopLabel) link.dataset.desktopLabel = "Email JF";
-
-    link.href = smsMode ? buildSmsUrl() : buildEmailUrl();
-    link.textContent = smsMode ? link.dataset.mobileLabel : link.dataset.desktopLabel;
-    link.setAttribute("aria-label", smsMode ? "Text JF Auto Detailing" : "Email JF Auto Detailing");
-  });
-
-  qsa("[data-message-method-label]").forEach((element) => {
-    element.textContent = smsMode ? "Text message" : "Email enquiry";
-  });
-
-  qsa("[data-message-submit]").forEach((button) => {
-    button.textContent = smsMode ? "Prepare Text Message" : "Prepare Email";
-  });
-
-  qsa("[data-message-help]").forEach((element) => {
-    element.textContent = smsMode
-      ? "The button prepares a text message for you to send."
-      : emailAddress
-        ? "The button opens an email with your enquiry already filled in."
-        : "The button opens an email draft. The recipient will be added once the business email is confirmed.";
-  });
-};
-
-updateContactMethod();
 
 const menuToggle = qs(".menu-toggle");
 const navLinks = qs(".nav-links");
@@ -131,24 +77,6 @@ qsa("[data-compare]").forEach((range) => {
   update();
 });
 
-
-qsa("[data-load-map]").forEach((button) => {
-  button.addEventListener("click", () => {
-    const placeholder = button.closest("[data-map-embed]");
-    const src = placeholder?.dataset.mapSrc;
-    if (!placeholder || !src) return;
-
-    const iframe = document.createElement("iframe");
-    iframe.className = "location-map";
-    iframe.title = "Map showing the approximate Marks Tey and Colchester area";
-    iframe.src = src;
-    iframe.loading = "lazy";
-    iframe.referrerPolicy = "no-referrer-when-downgrade";
-    iframe.allowFullscreen = true;
-    placeholder.replaceWith(iframe);
-  });
-});
-
 qsa(".faq-question").forEach((button) => {
   button.addEventListener("click", () => {
     const isOpen = button.getAttribute("aria-expanded") === "true";
@@ -166,23 +94,143 @@ if (dateField) {
 
 const serviceSelect = qs("#service");
 const depositAlert = qs(".deposit-alert");
-if (serviceSelect && depositAlert) {
-  const updateDeposit = () => {
-    const needsDeposit = ["Machine Polishing", "Ceramic Coating (2 year)"].includes(serviceSelect.value);
-    depositAlert.classList.toggle("show", needsDeposit);
-  };
-  serviceSelect.addEventListener("change", updateDeposit);
-  updateDeposit();
+const paintStepWrap = qs("[data-paint-step-wrap]");
+const paintStepSelect = qs("#paint-step");
+const coatingTermWrap = qs("[data-coating-term-wrap]");
+const coatingTermSelect = qs("#coating-term");
+const vehicleSizeWrap = qs("[data-vehicle-size-wrap]");
+const vehicleSizeSelect = qs("#vehicle-size");
+
+const updateBookingOptions = () => {
+  if (!serviceSelect) return;
+  const isPaintCorrection = serviceSelect.value === "Paint Correction / Machine Polishing";
+  const isCeramicCoating = serviceSelect.value === "Ceramic Coating";
+  const needsVehicleSize = isPaintCorrection || isCeramicCoating;
+
+  if (paintStepWrap && paintStepSelect) {
+    paintStepWrap.hidden = !isPaintCorrection;
+    paintStepSelect.required = isPaintCorrection;
+    if (!isPaintCorrection) paintStepSelect.value = "";
+  }
+  if (coatingTermWrap && coatingTermSelect) {
+    coatingTermWrap.hidden = !isCeramicCoating;
+    coatingTermSelect.required = isCeramicCoating;
+    if (!isCeramicCoating) coatingTermSelect.value = "";
+  }
+  if (vehicleSizeWrap && vehicleSizeSelect) {
+    vehicleSizeWrap.hidden = !needsVehicleSize;
+    vehicleSizeSelect.required = needsVehicleSize;
+    if (!needsVehicleSize) vehicleSizeSelect.value = "";
+  }
+  if (depositAlert) {
+    depositAlert.classList.toggle("show", isPaintCorrection || isCeramicCoating);
+  }
+};
+
+if (serviceSelect) {
+  serviceSelect.addEventListener("change", updateBookingOptions);
+  updateBookingOptions();
 }
 
-const openPreparedMessage = (message, subject) => {
-  window.location.href = usesSms()
-    ? buildSmsUrl(message)
-    : buildEmailUrl(message, subject);
+const packagePicker = qs("[data-package-picker]");
+if (packagePicker) {
+  const packageType = qs("#package-type", packagePicker);
+  const packageStepWrap = qs("[data-package-step-wrap]", packagePicker);
+  const packageStep = qs("#package-step", packagePicker);
+  const packageTermWrap = qs("[data-package-term-wrap]", packagePicker);
+  const packageTerm = qs("#package-term", packagePicker);
+  const packageSizeWrap = qs("[data-package-size-wrap]", packagePicker);
+  const packageSize = qs("#package-size", packagePicker);
+  const packageTitle = qs("[data-package-title]", packagePicker);
+  const packageDescription = qs("[data-package-description]", packagePicker);
+  const packagePrice = qs("[data-package-price]", packagePicker);
+  const packageTime = qs("[data-package-time]", packagePicker);
+  const packageContinue = qs("[data-package-continue]", packagePicker);
+
+  const updatePackagePicker = () => {
+    const type = packageType?.value || "";
+    const isPaintCorrection = type === "paint-correction";
+    const isCeramicCoating = type === "ceramic-coating";
+    const hasService = Boolean(type);
+
+    if (packageStepWrap && packageStep) {
+      packageStepWrap.hidden = !isPaintCorrection;
+      packageStep.required = isPaintCorrection;
+      if (!isPaintCorrection) packageStep.value = "";
+    }
+    if (packageTermWrap && packageTerm) {
+      packageTermWrap.hidden = !isCeramicCoating;
+      packageTerm.required = isCeramicCoating;
+      if (!isCeramicCoating) packageTerm.value = "";
+    }
+    if (packageSizeWrap && packageSize) {
+      packageSizeWrap.hidden = !hasService;
+      packageSize.required = hasService;
+      if (!hasService) packageSize.value = "";
+    }
+
+    const isComplete = hasService && Boolean(packageSize?.value) &&
+      (!isPaintCorrection || Boolean(packageStep?.value)) &&
+      (!isCeramicCoating || Boolean(packageTerm?.value));
+
+    if (packageTitle) {
+      const sizeSummary = packageSize?.value === "Not sure — please advise"
+        ? "vehicle size to be confirmed"
+        : `${packageSize?.value || ""} vehicle`;
+      if (!hasService) packageTitle.textContent = "Choose a service to build your package.";
+      else if (isPaintCorrection && packageStep?.value && packageSize?.value) packageTitle.textContent = `${packageStep.value} paint correction · ${sizeSummary}`;
+      else if (isCeramicCoating && packageTerm?.value && packageSize?.value) packageTitle.textContent = `${packageTerm.value} ceramic coating · ${sizeSummary}`;
+      else packageTitle.textContent = isPaintCorrection ? "Choose a correction type and vehicle size." : "Choose a coating length and vehicle size.";
+    }
+    if (packageDescription) {
+      packageDescription.textContent = isComplete
+        ? "Your selection is ready to add to a booking enquiry. JF will confirm the exact package details with you."
+        : "Select the service, then choose the relevant stage or coating length and your vehicle size.";
+    }
+    if (packagePrice) packagePrice.textContent = "To be confirmed";
+    if (packageTime) packageTime.textContent = "To be confirmed";
+    if (packageContinue) {
+      packageContinue.disabled = !isComplete;
+      packageContinue.textContent = isComplete ? "Enquire about this package" : "Choose all options to continue";
+    }
+  };
+
+  [packageType, packageStep, packageTerm, packageSize].filter(Boolean).forEach((field) => {
+    field.addEventListener("change", updatePackagePicker);
+  });
+
+  packageContinue?.addEventListener("click", () => {
+    if (packageContinue.disabled) return;
+    const params = new URLSearchParams();
+    params.set("package", packageType.value);
+    params.set("size", packageSize.value);
+    if (packageType.value === "paint-correction") params.set("step", packageStep.value);
+    if (packageType.value === "ceramic-coating") params.set("term", packageTerm.value);
+    window.location.href = `booking.html?${params.toString()}#booking-form`;
+  });
+
+  updatePackagePicker();
+}
+
+const openSms = (message) => {
+  const separator = config.smsUrl.includes("?") ? "&" : "?";
+  window.location.href = `${config.smsUrl}${separator}body=${encodeURIComponent(message)}`;
 };
 
 const bookingForm = qs("[data-booking-form]");
 if (bookingForm) {
+  const bookingParams = new URLSearchParams(window.location.search);
+  const selectedPackage = bookingParams.get("package");
+  if (selectedPackage === "paint-correction" && serviceSelect) {
+    serviceSelect.value = "Paint Correction / Machine Polishing";
+    if (paintStepSelect) paintStepSelect.value = bookingParams.get("step") || "";
+  } else if (selectedPackage === "ceramic-coating" && serviceSelect) {
+    serviceSelect.value = "Ceramic Coating";
+    if (coatingTermSelect) coatingTermSelect.value = bookingParams.get("term") || "";
+  }
+  if (vehicleSizeSelect && bookingParams.get("size")) vehicleSizeSelect.value = bookingParams.get("size");
+  updateBookingOptions();
+
   bookingForm.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!bookingForm.reportValidity()) return;
@@ -196,13 +244,16 @@ if (bookingForm) {
       `Phone: ${data.get("phone")}`,
       `Vehicle: ${data.get("vehicle")}`,
       `Service: ${data.get("service")}`,
+      data.get("paintStep") ? `Paint correction: ${data.get("paintStep")}` : "",
+      data.get("coatingTerm") ? `Coating protection: ${data.get("coatingTerm")}` : "",
+      data.get("vehicleSize") ? `Vehicle size: ${data.get("vehicleSize")}` : "",
       extras.length ? `Extras: ${extras.join(", ")}` : "Extras: None",
       `Preferred date: ${data.get("date")}`,
       `Preferred time: ${data.get("time")}`,
       data.get("notes") ? `Notes: ${data.get("notes")}` : ""
     ].filter(Boolean).join("\n");
 
-    openPreparedMessage(message, "JF Auto Detailing booking enquiry");
+    openSms(message);
   });
 }
 
@@ -221,6 +272,6 @@ if (contactForm) {
       `Message: ${data.get("message")}`
     ].join("\n");
 
-    openPreparedMessage(message, "JF Auto Detailing enquiry");
+    openSms(message);
   });
 }

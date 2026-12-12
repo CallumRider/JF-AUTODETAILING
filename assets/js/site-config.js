@@ -6,9 +6,8 @@ window.JF_SITE_CONFIG = {
   phoneDisplay: "07718 823290",
   phoneHref: "+447718823290",
   smsUrl: "sms:+447718823290",
-  email: "jfautodetailingsupport@gmail.com",
-  hoursShort: "Hours vary · usually available 7 days by arrangement",
-  hoursLong: "Working hours vary, but appointments can usually be arranged on any day of the week, subject to personal availability.",
+  email: "",
+  hours: "Flexible — arranged with each customer",
   paymentMethods: "Cash or bank transfer",
   social: {
     instagram: "https://www.instagram.com/jf.auto.details/",
