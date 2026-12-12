@@ -628,3 +628,29 @@ textarea{min-height:140px;resize:vertical}
   .review-attribution{align-items:flex-start;flex-direction:column;gap:.2rem}
   .review-more .btn{width:100%}
 }
+
+
+/* Restored Marks Tey location map — December 2026 */
+.location-box{grid-template-columns:minmax(0,1fr) minmax(320px,1fr)}
+.location-box-map{display:grid;grid-template-rows:minmax(320px,1fr) auto;min-width:0;overflow:hidden;background:#0c1014;border:1px solid var(--line);border-top:3px solid var(--orange)}
+.location-box-map .location-map{height:100%;min-height:320px}
+.location-box-map-footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 1rem;color:#bfc7ce;background:#0b0f13;font-size:.84rem}
+.location-box-map-footer a{color:var(--orange-bright);font-family:var(--display);font-weight:800;white-space:nowrap}
+.location-map{display:block;width:100%;height:430px;border:0;background:#0c1014}
+.map-consent{display:grid;place-items:center;width:100%;height:100%;min-height:320px;padding:1.4rem;text-align:center;background:radial-gradient(circle at 50% 42%,rgba(245,130,32,.12),transparent 14rem),repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 1px,transparent 1px 28px),#0c1014}
+.map-consent-inner{max-width:430px}
+.map-consent-inner strong{display:block;margin-top:.55rem;color:#fff;font-family:var(--display);font-size:1.25rem}
+.map-consent-inner p{margin:.65rem auto 1rem;color:#bdc6ce;font-size:.92rem}
+.map-pin{display:grid;place-items:center;width:54px;height:54px;margin-inline:auto;border:1px solid var(--orange-line);border-radius:50%;color:var(--orange-bright);background:rgba(245,130,32,.08);font-size:1.65rem}
+.map-consent .btn{min-height:44px}
+@media(max-width:900px){
+  .location-box{grid-template-columns:1fr}
+  .location-box-map{grid-template-rows:320px auto}
+  .location-box-map .location-map{min-height:320px}
+}
+@media(max-width:640px){
+  .location-box-map{grid-template-rows:280px auto}
+  .location-box-map .location-map{min-height:280px}
+  .map-consent{min-height:280px}
+  .location-box-map-footer{align-items:flex-start;flex-direction:column}
+}
