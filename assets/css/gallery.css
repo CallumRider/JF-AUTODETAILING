@@ -1,0 +1,9 @@
+/* Additional customer vehicle photos */
+.gallery-stills-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.8rem,3vw,2.5rem);max-width:1040px;margin-inline:auto}
+.gallery-still{min-width:0;margin:0}
+.gallery-still-image{aspect-ratio:3/4;overflow:hidden;background:#10151a;border-bottom:2px solid var(--orange)}
+.gallery-still-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.gallery-still:hover .gallery-still-image img{transform:scale(1.025)}
+@media(max-width:900px){.gallery-stills-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}}
+@media(max-width:560px){.gallery-stills-grid{grid-template-columns:1fr;gap:1.25rem}}
+@media(prefers-reduced-motion:reduce){.gallery-still-image img{transition:none}}
