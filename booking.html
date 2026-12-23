@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="description" content="Request a JF Auto Detailing booking in Marks Tey by preparing a text message with your vehicle and preferred service.">
+<meta name="description" content="Book fully mobile car valeting and detailing with JF Auto Detailing, based in Marks Tey and travelling to customers across Colchester and surrounding areas.">
 <meta name="theme-color" content="#050709">
 <title>Book Now | JF Auto Detailing</title>
 <link rel="icon" href="assets/images/favicon-jf.ico?v=11" sizes="any">
@@ -13,10 +13,10 @@
 <script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="assets/css/style.css?v=18">
 <link rel="stylesheet" href="assets/css/booking.css?v=3">
-<script defer src="assets/js/site-config.js?v=11"></script>
+<script defer src="assets/js/site-config.js?v=12"></script>
 <script defer src="assets/js/script.js?v=12"></script>
 <script defer src="assets/js/booking.js?v=1"></script>
-<script defer src="assets/js/booking-message.js?v=1"></script>
+<script defer src="assets/js/booking-message.js?v=2"></script>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site-header">
@@ -30,7 +30,7 @@
     </nav>
   </div>
 </header><main id="main-content">
-<section class="page-hero"><div class="container"><span class="eyebrow">Book Now</span><h1>Choose your service. See your estimate.</h1><p>Tell us about your vehicle and what you need. The estimate updates as you make your selections, then you can send the details straight to JF by text.</p></div></section>
+<section class="page-hero"><div class="container"><span class="eyebrow">Book Now</span><h1>Choose your service. See your estimate.</h1><p>JF is fully mobile and travels to your address. Tell us about your vehicle, service address and what you need; the estimate updates as you make your selections.</p></div></section>
 <section class="section"><div class="container form-shell booking-shell">
   <form class="form-card booking-card" id="booking-form" data-smart-booking-form>
     <div class="booking-section-heading"><span class="booking-section-number">01</span><div><h2>Your details</h2><p>So JF knows who to reply to.</p></div></div>
@@ -38,6 +38,7 @@
       <div class="form-group"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Enter your name"></div>
       <div class="form-group"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Enter your phone number"></div>
       <div class="form-group full"><label for="vehicle">Vehicle make and model</label><input id="vehicle" name="vehicle" required placeholder="For example: Ford Fiesta"></div>
+      <div class="form-group full"><label for="service-address">Service address (including postcode)</label><input id="service-address" name="address" autocomplete="street-address" required placeholder="Enter the address where JF should visit"></div>
     </div>
 
     <div class="booking-section-heading"><span class="booking-section-number">02</span><div><h2>Choose your service</h2><p>Choose a service to see its price and typical time.</p></div></div>
@@ -111,9 +112,9 @@
       <li><span>Press the button to open WhatsApp on desktop or Messages on iPhone/iPad, with your details filled in.</span></li>
       <li><span>Send your message to 07718 823290. If it does not open, use the copy-message instructions below the form.</span></li>
       <li><span>JF will reply and agree a suitable date and time with you.</span></li>
-      <li><span>Drop the vehicle off in Marks Tey and collect it when complete.</span></li>
+      <li><span>JF travels to your service address and completes the work at your location.</span></li>
     </ol>
-    <div class="form-note">Please make sure there is access to a hose tap and an electrical plug for the extension cable. If the weather is unsuitable, the booking can be rearranged.</div>
+    <div class="form-note">Please make sure there is access to a hose tap and an electrical plug at the service address for the hose and extension cable. If the weather is unsuitable, the booking can be rearranged.</div>
     <a class="booking-pricing-link" href="pricing.html">View the full price list →</a>
   </aside>
 </div></section>
@@ -128,7 +129,7 @@
         <a class="logo footer-logo" href="index.html" aria-label="JF Auto Detailing homepage">
           <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="602" height="146" alt="JF Auto Detailing" loading="lazy">
         </a>
-        <p data-config-text="footerDescription">Drop-off valeting and detailing in Marks Tey.</p>
+        <p data-config-text="footerDescription">Fully mobile valeting and detailing based in Marks Tey.</p>
       </div>
       <div>
         <h4>Explore</h4>
