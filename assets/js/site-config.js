@@ -14,5 +14,5 @@ window.JF_SITE_CONFIG = {
     tiktok: "https://www.tiktok.com/@jf.autodetailing",
     facebook: "https://www.facebook.com/JF.auto.detailing1"
   },
-  footerDescription: "Drop-off valeting and detailing in Marks Tey, serving customers from Colchester and surrounding areas."
+  footerDescription: "Fully mobile valeting and detailing based in Marks Tey, serving customers from Colchester and surrounding areas."
 };

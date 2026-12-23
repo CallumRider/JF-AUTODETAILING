@@ -30,6 +30,7 @@
       `Name: ${fieldValue('name')}`,
       `Phone: ${fieldValue('phone')}`,
       `Vehicle: ${fieldValue('vehicle')}`,
+      `Service address: ${fieldValue('address')}`,
       `Service: ${form.querySelector('#booking-service')?.selectedOptions[0]?.textContent.trim() || ''}`
     ];
 
